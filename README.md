@@ -52,4 +52,4 @@ The breach check uses **k-anonymity**: only the first 5 characters of the SHA-1 
 MIT License — free to use and modify.
 
 ---
-*Built as part of my Cybersecurity & Cloud Computing portfolio*
+*Built while learning cybersecurity and cloud concepts*
