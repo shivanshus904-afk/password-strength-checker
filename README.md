@@ -1,6 +1,6 @@
 # 🔐 Password Strength Checker & Generator
 
-A Python cybersecurity tool that analyzes password strength, generates secure passwords, and checks if your password has appeared in known data breaches using the **HaveIBeenPwned** API.
+This project checks how strong a password is and can also generate secure passwords and checks if your password has appeared in known data breaches using the **HaveIBeenPwned** API.
 
 ## 🚀 Features
 
