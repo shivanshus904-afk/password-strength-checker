@@ -47,6 +47,17 @@ Choose (1-4): 2
 
 The breach check uses **k-anonymity**: only the first 5 characters of the SHA-1 hash are sent to the API. Your actual password never leaves your machine.
 
+## 💡 What I Learned
+
+- Learned how password strength checking works
+- Understood basics of cybersecurity practices
+- Improved Python logic building
+
+## 🚧 Challenges Faced
+
+- Difficulty in writing regex for password validation
+- Took time to handle edge cases
+
 ## 📄 License
 
 MIT License — free to use and modify.
